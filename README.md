@@ -8,5 +8,6 @@ https://github.com/user-attachments/assets/f3a1b5c4-66e4-48ef-845f-68bbdbe0601f
 
 ## Source of the left video
 The left video and the mouse trajectories are from the Live Mouse Tracker validation dataset (Experiment 6644): https://micecraft.org/lmt/
+
 de Chaumont F., Ey E., Torquet N., et al. Real-time analysis of the behaviour of groups of mice via a depth-sensing camera and machine learning. *Nature Biomedical Engineering* 3, 930–942 (2019). https://doi.org/10.1038/s41551-019-0396-1
 
