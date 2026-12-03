@@ -2,9 +2,9 @@
 
 Tracking optical wireless power transfer for freely moving mice (xACT Lab, Kyungil University)
 
-Left: original Live Mouse Tracker recording (4 mice). Right: the same trajectories replayed on a projector bench, with the laser tracking the PV cell on each mouse.
-
 ![LAPUTA concept: a ceiling camera and a laser with a 2-axis mirror track a PV cell on the back of a freely moving mouse; a predictor compensates the ~50 ms camera latency](docs/laputa_concept.png)
+
+Left: original Live Mouse Tracker recording (4 mice). Right: the same trajectories replayed on a projector bench, with the laser tracking the PV cell on each mouse.
 
 https://github.com/user-attachments/assets/f3a1b5c4-66e4-48ef-845f-68bbdbe0601f
 
