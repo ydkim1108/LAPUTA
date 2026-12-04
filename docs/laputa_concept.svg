@@ -42,7 +42,7 @@
 
     <!-- camera field of view -->
     <path d="M307,180 L70,600 M307,180 L740,600" stroke="#4a6b8a" stroke-width="1.6" stroke-dasharray="7,6" fill="none"/>
-    <text x="112" y="388" font-size="14" fill="#4a6b8a" transform="rotate(-60 112 388)">camera view, 30 fps</text>
+    <text x="112" y="388" font-size="14" fill="#4a6b8a" transform="rotate(-60 112 388)">camera view, 60 fps</text>
 
     <!-- arena -->
     <rect x="60" y="600" width="690" height="16" fill="#d9cdb8" stroke="#8a7a60" stroke-width="1.5"/>
